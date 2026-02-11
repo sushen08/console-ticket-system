@@ -1,0 +1,105 @@
+# 🎫 Console Ticket Management System (Core Java + MySQL)
+
+A simple enterprise-style Ticket Management System built using Core Java and MySQL with proper layered architecture (DAO, Service, Model).
+
+This project simulates how internal corporate ticket systems work.
+
+---
+
+## 🚀 Features
+
+- User & Admin Login
+- Role-based access control
+- Create Ticket
+- View All Tickets
+- Update Ticket Status
+- Delete Ticket (Admin only)
+- Password Hashing (SHA-256)
+- JDBC Database Integration
+- Clean layered architecture
+
+---
+
+## 🏗 Architecture
+org.example
+├── config
+├── controller
+├── dao
+├── model
+├── service
+└── util
+
+Follows:
+- Model Layer
+- DAO Layer
+- Service Layer
+- Controller (Main)
+- Database Layer
+
+---
+
+## 🛠 Tech Stack
+
+- Java
+- JDBC
+- MySQL
+- IntelliJ IDEA
+- Git
+
+---
+
+## 🗄 Database Schema
+
+### Users Table
+
+```sql
+CREATE TABLE users (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    username VARCHAR(100),
+    password VARCHAR(255),
+    role VARCHAR(50)
+);
+Tickets Table
+CREATE TABLE tickets (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    title VARCHAR(255),
+    description TEXT,
+    status VARCHAR(50)
+);
+🔐 Default Roles
+
+USER → Can create and view tickets
+
+ADMIN → Can update and delete tickets
+
+
+▶️ How to Run
+
+1.Install MySQL
+
+2.Create database
+
+3.Update DB credentials in DBConnection.java
+
+4.Run Main.java
+
+📌 Learning Outcome
+
+This project demonstrates:
+
+JDBC operations
+
+Exception handling
+
+Role-based access control
+
+Password hashing
+
+Clean enterprise structure
+
+CRUD operations
+
+👨‍💻 Author
+
+Sushen Singh Rana
+B.Tech Computer Science Engineering
